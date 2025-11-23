@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">S.O.S. Sender</string>
+    
+    <!-- Main Activity -->
+    <string name="sos_button">S.O.S.</string>
+    <string name="locate_me">Locate Me</string>
+    <string name="settings">Settings</string>
+    <string name="location_info">Location Info</string>
+    <string name="no_location">No location available</string>
+    <string name="gps_provider">GPS</string>
+    <string name="network_provider">Network</string>
+    <string name="unknown_provider">Unknown</string>
+    
+    <!-- Permission messages -->
+    <string name="permission_location_rationale">This app needs location permission to show your position on the map and include it in emergency messages.</string>
+    <string name="permission_sms_rationale">This app needs SMS permission to send emergency messages with your location.</string>
+    <string name="permission_denied_location">Location permission is required. Please grant it in Settings.</string>
+    <string name="permission_denied_sms">SMS permission is required to send emergency messages. Please grant it in Settings.</string>
+    <string name="permission_required">Required Permission</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="cancel">Cancel</string>
+    
+    <!-- SMS messages -->
+    <string name="sos_message_template">S.O.S. — I need help! My location: https://maps.google.com/?q=%1$s,%2$s (lat: %1$s, lon: %2$s) Accuracy: %3$sm</string>
+    <string name="sos_confirm_title">Send S.O.S. Message?</string>
+    <string name="sos_confirm_message">Send emergency message with your current location to %1$d recipient(s)?</string>
+    <string name="send">Send</string>
+    <string name="sending_sms">Sending S.O.S. message…</string>
+    <string name="sms_sent_success">S.O.S. message sent successfully</string>
+    <string name="sms_sent_failed">Failed to send S.O.S. message</string>
+    <string name="no_recipients">No recipients configured. Please set recipient numbers in Settings.</string>
+    <string name="no_location_for_sms">Cannot send S.O.S.: Location not available yet. Please wait for GPS fix.</string>
+    <string name="no_sim_selected">No SIM card selected. Please choose a SIM in Settings.</string>
+    
+    <!-- Settings Activity -->
+    <string name="settings_title">Settings</string>
+    <string name="recipient_number">Recipient Phone Number</string>
+    <string name="recipient_number_hint">Enter phone number (e.g., +1234567890)</string>
+    <string name="sim_selection">SIM Card Selection</string>
+    <string name="sim_auto">Auto (Default)</string>
+    <string name="sim_slot_1">SIM 1</string>
+    <string name="sim_slot_2">SIM 2</string>
+    <string name="save">Save</string>
+    <string name="saved">Settings saved</string>
+    <string name="invalid_phone_number">Invalid phone number format</string>
+    
+    <!-- Location info display -->
+    <string name="latitude">Latitude: %1$s</string>
+    <string name="longitude">Longitude: %1$s</string>
+    <string name="accuracy">Accuracy: %1$sm</string>
+    <string name="provider">Provider: %1$s</string>
+    <string name="timestamp">Time: %1$s</string>
+</resources>
